@@ -1,0 +1,12 @@
+[package]
+name = "math-anim-core"
+version = "0.1.0"
+edition = "2021"
+rust-version = "1.70"
+license = "MIT"
+description = "Deterministic mathematical animation: exact-endpoint morphs rendered to SVG frames"
+repository = "https://github.com/SuperInstance/math-anim-core"
+keywords = ["animation", "svg", "morph", "geometry", "deterministic"]
+categories = ["science", "algorithms"]
+
+[dependencies]
