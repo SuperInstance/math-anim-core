@@ -53,6 +53,5 @@ it composes with the certificates-and-honesty family.
 
 ## License
 
-MIT. Not yet on crates.io at first push; the publish sequencer owns
-registry publication and the manifest version will match the
-registry when it lands.
+MIT. Published on crates.io as `math-anim-core` 0.1.0 — API docs at
+<https://docs.rs/math-anim-core>.
